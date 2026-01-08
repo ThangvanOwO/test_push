@@ -1,0 +1,34 @@
+{
+    "name": "thang/simple-library",
+    "description": "A simple PHP library for common utilities",
+    "type": "library",
+    "keywords": ["php", "utility", "library", "helpers"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Thang",
+            "email": "thang@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SimpleLibrary\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SimpleLibrary\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

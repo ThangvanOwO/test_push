@@ -1,0 +1,27 @@
+# Ignore vendor directory
+/vendor/
+
+# Ignore Composer files
+composer.lock
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore test coverage
+/coverage/
+/.phpunit.cache/
+/.phpunit.result.cache
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
