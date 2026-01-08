@@ -1,5 +1,5 @@
 {
-    "name": "thang/simple-library",
+    "name": "thangvanowo/simple-library",
     "description": "A simple PHP library for common utilities",
     "type": "library",
     "keywords": ["php", "utility", "library", "helpers"],

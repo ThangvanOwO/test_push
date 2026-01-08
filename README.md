@@ -7,7 +7,7 @@ A simple PHP library providing common utility and validation functions.
 You can install this library via Composer:
 
 ```bash
-composer require thang/simple-library
+composer require thangvanowo/simple-library
 ```
 
 ## Requirements
